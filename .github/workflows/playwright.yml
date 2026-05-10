@@ -9,7 +9,7 @@ jobs:
     timeout-minutes: 60
     runs-on: ubuntu-latest
     env:
-      DOTENV_PRIVATE_KEY: ${{ secrets.DOTENV_PRIVATE_KEY }}
+      DOTENV_PRIVATE_KEY_TESTDEVELOPMENT: ${{ secrets.DOTENV_PRIVATE_KEY }}
     steps:
     - uses: actions/checkout@v4
     - uses: actions/setup-node@v4
