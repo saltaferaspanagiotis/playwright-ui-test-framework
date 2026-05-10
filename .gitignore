@@ -1,0 +1,15 @@
+
+# dotenvx private keys - never commit
+.env.keys
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+#Other
+/.claude
+/.mcp.json

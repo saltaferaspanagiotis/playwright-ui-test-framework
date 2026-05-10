@@ -1,0 +1,9 @@
+{
+    "compilerOptions": {
+        "strict": false,
+        "moduleResolution": "bundler",
+        "resolveJsonModule": true,
+        "esModuleInterop": true,
+        "types": ["node"]
+    }
+}
