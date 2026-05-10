@@ -34,7 +34,7 @@ export default defineConfig({
     trace: 'on-first-retry',
     testIdAttribute: 'data-testid',
     screenshot: 'on',
-    headless: false 
+    headless: true 
   },
 
   /* Configure projects for major browsers */
